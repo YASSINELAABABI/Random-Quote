@@ -43,8 +43,5 @@ function quoteGenerator(){
         break
     }
         
-    
-    
-
 }
 
