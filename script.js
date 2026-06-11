@@ -22,9 +22,8 @@ const quotes = [
 ];
 
 const usedIndexes = new Set();
-
 const parragraphElement = document.getElementById("quote") ;
-const table = document.getElementById("table") ;
+
 
 function quoteGenerator(){
     if (usedIndexes.size >= quotes.length){
